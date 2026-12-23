@@ -44,7 +44,7 @@ tensorboard-plugin-wit==1.8.1
 torch==1.7.1
 torchmetrics==0.8.0
 torchvision==0.8.2
-tqdm==4.64.0
+tqdm==4.66.3
 typing_extensions==4.1.1
 urllib3==1.26.9
 Werkzeug==2.0.3
